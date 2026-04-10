@@ -1,0 +1,31 @@
+.container {
+    width: 1120px;
+    margin: auto;
+}
+
+.subheader {
+    background-color: #EFEFEF;
+}
+
+.subheader_list ul {
+    margin: 0;
+    padding: 0;
+    height: 50px;
+    display: flex;
+    list-style: none;
+    gap: 30px; 
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.subheader_link {
+    text-decoration: none;
+    color: #333333;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
