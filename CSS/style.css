@@ -29,3 +29,71 @@
     letter-spacing: 0%;
 
 }
+
+.header {
+    background-color: white;
+    
+}   
+
+.header_block {
+    height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo_block {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.logo_name {
+    padding: 0;
+    margin: 0;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    color: #F13C6E;
+}
+
+.call_back_block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.call_back_phone {
+    text-decoration: none;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: black;
+}
+
+.call_back_btn {
+    border: 2px solid #F13C6E;
+    border-radius: 20px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: black;
+    background-color: white;
+    width: 170px;
+    height: 40px;
+
+}
+
+.devider {
+    height: 1px;
+    background-color: #EFEFEF;
+}
