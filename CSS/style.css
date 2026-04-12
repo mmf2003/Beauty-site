@@ -1,5 +1,9 @@
+body {
+    margin: 0;
+}
+
 .container {
-    width: 1120px;
+    max-width: 1120px;
     margin: auto;
 }
 
@@ -90,10 +94,212 @@
     background-color: white;
     width: 170px;
     height: 40px;
-
 }
 
 .devider {
     height: 1px;
     background-color: #EFEFEF;
+}
+
+.menu_list ul {
+    margin: 0;
+    padding: 0;
+    height: 79px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+
+}
+
+.menu_link {
+    text-decoration: none;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+.hero_block {
+    width: 100%;
+    height: 604px;
+    background: url('../img/hero_img.jpg');
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: auto 100%;
+    background-color: #F13C6E;
+}
+
+.hero_cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 604px;
+}
+
+.hero_title {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 50px;
+}
+
+.hero_descr {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    width: 308px;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.hero_btn {
+    color: white;
+    border: 2px solid white;
+    background-color: #F13C6E;
+}
+
+.offers_block {
+    background-color: #EFEFEF;
+}
+
+.offers_title {
+    margin: 0;
+    padding: 0;
+    padding-top: 80px;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #000000;
+}
+
+.offers_cover {
+    margin-top: 38px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.offers_item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+    width: 255px;
+    height: 363px;
+    background-color: white;
+}
+
+.chair_img {
+    height: 166px;
+    width: 125px;
+}
+
+.chair_descr {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 141%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.chairs_price {
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    text-align: center;
+    color: black;
+}
+
+.buy_btn {
+    height: 35px;
+    width: 130px;
+    background-color: #F13C6E;
+    color: white;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 5%;
+    text-align: center;
+
+}
+
+.offers_information {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+.information_block {
+    width: 544px;
+    height: 212px;
+    background-color: #F13C6E;
+    display: flex;
+    justify-content: space-around;
+}
+
+.bonuses_block {
+    height: 212px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+.bonuses_title {
+    margin: 0;
+    padding: 0;
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+.bonuses_descr {
+    margin: 0;
+    padding: 0;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 141%;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+
+.email-input {
+    width: 225px;
+    height: 35px;
+    border: none;
+    border-radius: 25px;
+    padding: 0 20px;
+    font-size: 16px;
+    outline: none;
+}
+
+.icon_block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
