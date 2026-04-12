@@ -254,7 +254,7 @@ body {
 }
 
 .buy_btn:hover {
-    background: linear-gradient(135deg, #F13C6E,white);
+    background: linear-gradient(135deg, #F13C6E,#EFEFEF);
     color: black;
 }
 
