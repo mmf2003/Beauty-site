@@ -409,6 +409,25 @@ body {
     color: white;
 }
 
+.subfooter {
+    background-color: #EFEFEF;
+}
+
+.subfooter_container {
+    height: 64px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subfooter_text {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #828282;
+}
 
 
 
