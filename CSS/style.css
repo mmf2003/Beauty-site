@@ -96,6 +96,11 @@ body {
     height: 40px;
 }
 
+.call_back_btn:hover {
+    background-color: #F13C6E;
+    color: white;
+}
+
 .devider {
     height: 1px;
     background-color: #EFEFEF;
@@ -171,6 +176,11 @@ body {
     background-color: #F13C6E;
 }
 
+.hero_btn:hover {
+     background-color: white;
+     color: #F13C6E;
+}
+
 .offers_block {
     background-color: #EFEFEF;
 }
@@ -241,7 +251,11 @@ body {
     line-height: 100%;
     letter-spacing: 5%;
     text-align: center;
+}
 
+.buy_btn:hover {
+    background: linear-gradient(135deg, #F13C6E,white);
+    color: black;
 }
 
 .offers_information {
