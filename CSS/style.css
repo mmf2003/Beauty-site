@@ -3,7 +3,7 @@ body {
 }
 
 .container {
-    max-width: 1120px;
+    max-width: 1110px;
     margin: auto;
 }
 
@@ -251,7 +251,7 @@ body {
 }
 
 .information_block {
-    width: 544px;
+    width: 540px;
     height: 212px;
     background-color: #F13C6E;
     display: flex;
@@ -303,3 +303,34 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+
+.impulse_block {
+    height: 119px;
+    background-color: white;
+    display: flex;
+}
+
+.impulse_item {
+    height: 119px;
+    width: 277.5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+.impulse_block .impulse_item:last-child {
+    border-right: hidden;
+}
+
+.impulse_block_low>.impulse_item {
+    border-bottom: none;
+}
+
+.offers_pad {
+    padding-bottom: 80px;
+}
+
+
