@@ -189,9 +189,9 @@ body {
 
 .offers_cover {
     margin-top: 38px;
-    margin-bottom: 100px;
     display: flex;
     justify-content: space-between;
+    margin-bottom: 80px;
 }
 
 .offers_item {
@@ -317,8 +317,8 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    border-right: 1px solid black;
-    border-bottom: 1px solid black;
+    border-right: 1px solid #EFEFEF;
+    border-bottom: 1px solid #EFEFEF;
 }
 
 .impulse_block .impulse_item:last-child {
@@ -332,5 +332,87 @@ body {
 .offers_pad {
     padding-bottom: 80px;
 }
+
+.footer {
+    background-color: white;
+    margin-top: 60px;
+}
+
+.footer_container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_title {
+    margin: 0;
+    padding: 0;
+    font-family: Roboto;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 141%;
+    letter-spacing: 0%;
+    color: black;
+}
+
+.footer_nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer_link {
+    text-decoration: none;
+    color: #828282;
+    padding: 0;
+    margin: 0;
+}
+
+.footer_devider {
+    width: 255px;
+    height: 1px;
+    background-color: #EFEFEF;
+    margin-top: 30px;
+}
+
+.footer_nav ul {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-bottom: 60px;
+}
+
+
+.link_cover {
+    height: 120px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.link_cover a {
+    width: 45px;
+    height: 45px;
+    border: 2px solid #F13C6E;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #F13C6E;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link_cover a:hover {
+    background: #f43672;
+    color: white;
+}
+
+
+
+
+
+
 
 
